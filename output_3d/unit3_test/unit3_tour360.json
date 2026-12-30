@@ -1,0 +1,1253 @@
+{
+  "start_node_id": "f0_foyer_1",
+  "nodes": [
+    {
+      "id": "f0_kitchen_0",
+      "label": "KITCHEN",
+      "room_type": "kitchen",
+      "floor": 0,
+      "x": 1.262,
+      "y": 3.353,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        1.262,
+        3.353,
+        1.55
+      ],
+      "pos_gl": [
+        1.262,
+        1.55,
+        -3.353
+      ],
+      "default_yaw_deg": 160.2
+    },
+    {
+      "id": "f0_foyer_1",
+      "label": "FOYER",
+      "room_type": "foyer",
+      "floor": 0,
+      "x": 3.7,
+      "y": 2.591,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        3.7,
+        2.591,
+        1.55
+      ],
+      "pos_gl": [
+        3.7,
+        1.55,
+        -2.591
+      ],
+      "default_yaw_deg": 227.2
+    },
+    {
+      "id": "f0_wc_2",
+      "label": "M.TOILET.L",
+      "room_type": "wc",
+      "floor": 0,
+      "x": -2.87,
+      "y": 0.567,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        -2.87,
+        0.567,
+        1.55
+      ],
+      "pos_gl": [
+        -2.87,
+        1.55,
+        -0.567
+      ],
+      "default_yaw_deg": 208.6
+    },
+    {
+      "id": "f0_wc_3",
+      "label": "C.TOILET",
+      "room_type": "wc",
+      "floor": 0,
+      "x": -0.195,
+      "y": 0.55,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        -0.195,
+        0.55,
+        1.55
+      ],
+      "pos_gl": [
+        -0.195,
+        1.55,
+        -0.55
+      ],
+      "default_yaw_deg": 270.4
+    },
+    {
+      "id": "f0_foyer_4",
+      "label": "PASSAGE",
+      "room_type": "foyer",
+      "floor": 0,
+      "x": -0.229,
+      "y": -0.584,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        -0.229,
+        -0.584,
+        1.55
+      ],
+      "pos_gl": [
+        -0.229,
+        1.55,
+        0.584
+      ],
+      "default_yaw_deg": 1.7
+    },
+    {
+      "id": "f0_bedroom_5",
+      "label": "M.BEDROOM1",
+      "room_type": "bedroom",
+      "floor": 0,
+      "x": -3.547,
+      "y": -0.675,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        -3.547,
+        -0.675,
+        1.55
+      ],
+      "pos_gl": [
+        -3.547,
+        1.55,
+        0.675
+      ],
+      "default_yaw_deg": 28.6
+    },
+    {
+      "id": "f0_living_6",
+      "label": "LIVING/DINING",
+      "room_type": "living",
+      "floor": 0,
+      "x": 2.227,
+      "y": -1.177,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        2.227,
+        -1.177,
+        1.55
+      ],
+      "pos_gl": [
+        2.227,
+        1.55,
+        1.177
+      ],
+      "default_yaw_deg": 356.2
+    },
+    {
+      "id": "f0_bedroom_7",
+      "label": "BEDROOM1",
+      "room_type": "bedroom",
+      "floor": 0,
+      "x": -0.466,
+      "y": -1.922,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        -0.466,
+        -1.922,
+        1.55
+      ],
+      "pos_gl": [
+        -0.466,
+        1.55,
+        1.922
+      ],
+      "default_yaw_deg": 10.0
+    },
+    {
+      "id": "f0_terrace_8",
+      "label": "BALCONY",
+      "room_type": "terrace",
+      "floor": 0,
+      "x": 2.599,
+      "y": -3.615,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        2.599,
+        -3.615,
+        1.55
+      ],
+      "pos_gl": [
+        2.599,
+        1.55,
+        3.615
+      ],
+      "default_yaw_deg": 351.3
+    },
+    {
+      "id": "f0_dining_9",
+      "label": "DINING TABLE",
+      "room_type": "dining",
+      "floor": 0,
+      "x": 2.077,
+      "y": 1.088,
+      "z_floor": 0.0,
+      "z_eye": 1.55,
+      "pos_dxf": [
+        2.077,
+        1.088,
+        1.55
+      ],
+      "pos_gl": [
+        2.077,
+        1.55,
+        -1.088
+      ],
+      "default_yaw_deg": 340.2
+    }
+  ],
+  "edges": [
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_dining_9",
+      "to_label": "DINING TABLE",
+      "distance_m": 2.41,
+      "bearing_deg": 160.2,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_dining_9",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 2.41,
+      "bearing_deg": 340.2,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_1",
+      "to": "f0_dining_9",
+      "to_label": "DINING TABLE",
+      "distance_m": 2.21,
+      "bearing_deg": 227.2,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_dining_9",
+      "to": "f0_foyer_1",
+      "to_label": "FOYER",
+      "distance_m": 2.21,
+      "bearing_deg": 47.2,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_2",
+      "to": "f0_bedroom_5",
+      "to_label": "M.BEDROOM1",
+      "distance_m": 1.41,
+      "bearing_deg": 208.6,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bedroom_5",
+      "to": "f0_wc_2",
+      "to_label": "M.TOILET.L",
+      "distance_m": 1.41,
+      "bearing_deg": 28.6,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_2",
+      "to": "f0_wc_3",
+      "to_label": "C.TOILET",
+      "distance_m": 2.68,
+      "bearing_deg": 90.4,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_3",
+      "to": "f0_wc_2",
+      "to_label": "M.TOILET.L",
+      "distance_m": 2.68,
+      "bearing_deg": 270.4,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_3",
+      "to": "f0_foyer_4",
+      "to_label": "PASSAGE",
+      "distance_m": 1.13,
+      "bearing_deg": 181.7,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_4",
+      "to": "f0_wc_3",
+      "to_label": "C.TOILET",
+      "distance_m": 1.13,
+      "bearing_deg": 1.7,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_3",
+      "to": "f0_dining_9",
+      "to_label": "DINING TABLE",
+      "distance_m": 2.33,
+      "bearing_deg": 76.7,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_dining_9",
+      "to": "f0_wc_3",
+      "to_label": "C.TOILET",
+      "distance_m": 2.33,
+      "bearing_deg": 256.7,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_4",
+      "to": "f0_bedroom_7",
+      "to_label": "BEDROOM1",
+      "distance_m": 1.36,
+      "bearing_deg": 190.0,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bedroom_7",
+      "to": "f0_foyer_4",
+      "to_label": "PASSAGE",
+      "distance_m": 1.36,
+      "bearing_deg": 10.0,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_6",
+      "to": "f0_dining_9",
+      "to_label": "DINING TABLE",
+      "distance_m": 2.27,
+      "bearing_deg": 356.2,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_dining_9",
+      "to": "f0_living_6",
+      "to_label": "LIVING/DINING",
+      "distance_m": 2.27,
+      "bearing_deg": 176.2,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_6",
+      "to": "f0_terrace_8",
+      "to_label": "BALCONY",
+      "distance_m": 2.47,
+      "bearing_deg": 171.3,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_terrace_8",
+      "to": "f0_living_6",
+      "to_label": "LIVING/DINING",
+      "distance_m": 2.47,
+      "bearing_deg": 351.3,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_foyer_1",
+      "to_label": "FOYER",
+      "distance_m": 2.55,
+      "bearing_deg": 107.4,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_1",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 2.55,
+      "bearing_deg": 287.4,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_wc_2",
+      "to_label": "M.TOILET.L",
+      "distance_m": 4.98,
+      "bearing_deg": 236.0,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_2",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 4.98,
+      "bearing_deg": 56.0,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_wc_3",
+      "to_label": "C.TOILET",
+      "distance_m": 3.16,
+      "bearing_deg": 207.5,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_3",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 3.16,
+      "bearing_deg": 27.5,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_foyer_4",
+      "to_label": "PASSAGE",
+      "distance_m": 4.21,
+      "bearing_deg": 200.7,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_4",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 4.21,
+      "bearing_deg": 20.7,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_living_6",
+      "to_label": "LIVING/DINING",
+      "distance_m": 4.63,
+      "bearing_deg": 168.0,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_6",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 4.63,
+      "bearing_deg": 348.0,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_1",
+      "to": "f0_living_6",
+      "to_label": "LIVING/DINING",
+      "distance_m": 4.05,
+      "bearing_deg": 201.4,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_6",
+      "to": "f0_foyer_1",
+      "to_label": "FOYER",
+      "distance_m": 4.05,
+      "bearing_deg": 21.4,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_2",
+      "to": "f0_foyer_4",
+      "to_label": "PASSAGE",
+      "distance_m": 2.88,
+      "bearing_deg": 113.5,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_4",
+      "to": "f0_wc_2",
+      "to_label": "M.TOILET.L",
+      "distance_m": 2.88,
+      "bearing_deg": 293.5,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_3",
+      "to": "f0_living_6",
+      "to_label": "LIVING/DINING",
+      "distance_m": 2.97,
+      "bearing_deg": 125.5,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_6",
+      "to": "f0_wc_3",
+      "to_label": "C.TOILET",
+      "distance_m": 2.97,
+      "bearing_deg": 305.5,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_3",
+      "to": "f0_bedroom_7",
+      "to_label": "BEDROOM1",
+      "distance_m": 2.49,
+      "bearing_deg": 186.3,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bedroom_7",
+      "to": "f0_wc_3",
+      "to_label": "C.TOILET",
+      "distance_m": 2.49,
+      "bearing_deg": 6.3,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_4",
+      "to": "f0_bedroom_5",
+      "to_label": "M.BEDROOM1",
+      "distance_m": 3.32,
+      "bearing_deg": 268.4,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bedroom_5",
+      "to": "f0_foyer_4",
+      "to_label": "PASSAGE",
+      "distance_m": 3.32,
+      "bearing_deg": 88.4,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_4",
+      "to": "f0_living_6",
+      "to_label": "LIVING/DINING",
+      "distance_m": 2.53,
+      "bearing_deg": 103.6,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_6",
+      "to": "f0_foyer_4",
+      "to_label": "PASSAGE",
+      "distance_m": 2.53,
+      "bearing_deg": 283.6,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_foyer_4",
+      "to": "f0_dining_9",
+      "to_label": "DINING TABLE",
+      "distance_m": 2.85,
+      "bearing_deg": 54.1,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_dining_9",
+      "to": "f0_foyer_4",
+      "to_label": "PASSAGE",
+      "distance_m": 2.85,
+      "bearing_deg": 234.1,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bedroom_5",
+      "to": "f0_bedroom_7",
+      "to_label": "BEDROOM1",
+      "distance_m": 3.32,
+      "bearing_deg": 112.0,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bedroom_7",
+      "to": "f0_bedroom_5",
+      "to_label": "M.BEDROOM1",
+      "distance_m": 3.32,
+      "bearing_deg": 292.0,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_6",
+      "to": "f0_bedroom_7",
+      "to_label": "BEDROOM1",
+      "distance_m": 2.79,
+      "bearing_deg": 254.5,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bedroom_7",
+      "to": "f0_living_6",
+      "to_label": "LIVING/DINING",
+      "distance_m": 2.79,
+      "bearing_deg": 74.5,
+      "compass": "E",
+      "is_stairs": false
+    }
+  ],
+  "minimap": {
+    "bounds": [
+      -4.7,
+      -4.93,
+      4.7,
+      4.93
+    ],
+    "floors": [
+      {
+        "floor": 0,
+        "name": "Floor 0",
+        "floor_rings": [
+          [
+            [
+              -4.7,
+              -0.08
+            ],
+            [
+              -3.4,
+              -0.08
+            ],
+            [
+              -3.4,
+              1.37
+            ],
+            [
+              -1.43,
+              1.37
+            ],
+            [
+              -1.43,
+              4.44
+            ],
+            [
+              4.15,
+              4.44
+            ],
+            [
+              3.85,
+              4.93
+            ],
+            [
+              4.7,
+              4.93
+            ],
+            [
+              4.7,
+              -4.45
+            ],
+            [
+              1.68,
+              -4.45
+            ],
+            [
+              1.68,
+              -4.54
+            ],
+            [
+              1.46,
+              -4.54
+            ],
+            [
+              1.46,
+              -4.45
+            ],
+            [
+              -3.94,
+              -4.45
+            ],
+            [
+              -3.94,
+              -4.93
+            ],
+            [
+              -4.7,
+              -4.93
+            ],
+            [
+              -4.7,
+              -0.08
+            ]
+          ]
+        ],
+        "wall_rings": [
+          [
+            [
+              -1.4,
+              -1.27
+            ],
+            [
+              -1.4,
+              -2.17
+            ],
+            [
+              -1.21,
+              -2.17
+            ],
+            [
+              -1.4,
+              -2.25
+            ],
+            [
+              -1.4,
+              -4.03
+            ],
+            [
+              -1.21,
+              -4.11
+            ],
+            [
+              -1.4,
+              -4.11
+            ],
+            [
+              -1.4,
+              -4.28
+            ],
+            [
+              -0.97,
+              -4.28
+            ],
+            [
+              -0.97,
+              -4.45
+            ],
+            [
+              -1.63,
+              -4.45
+            ],
+            [
+              -1.63,
+              -3.88
+            ],
+            [
+              -1.92,
+              -3.88
+            ],
+            [
+              -1.92,
+              -3.69
+            ],
+            [
+              -1.58,
+              -3.69
+            ],
+            [
+              -1.58,
+              -1.08
+            ],
+            [
+              0.65,
+              -1.08
+            ],
+            [
+              0.65,
+              -1.27
+            ],
+            [
+              -1.4,
+              -1.27
+            ]
+          ],
+          [
+            [
+              -2.85,
+              1.19
+            ],
+            [
+              -3.26,
+              1.19
+            ],
+            [
+              -3.26,
+              -0.07
+            ],
+            [
+              -1.67,
+              -0.07
+            ],
+            [
+              -1.67,
+              -0.27
+            ],
+            [
+              -4.48,
+              -0.27
+            ],
+            [
+              -4.48,
+              -3.73
+            ],
+            [
+              -3.94,
+              -3.73
+            ],
+            [
+              -3.94,
+              -3.89
+            ],
+            [
+              -4.51,
+              -3.89
+            ],
+            [
+              -4.51,
+              -4.78
+            ],
+            [
+              -3.94,
+              -4.78
+            ],
+            [
+              -3.94,
+              -4.93
+            ],
+            [
+              -4.7,
+              -4.93
+            ],
+            [
+              -4.7,
+              -0.08
+            ],
+            [
+              -3.4,
+              -0.08
+            ],
+            [
+              -3.4,
+              1.37
+            ],
+            [
+              -2.29,
+              1.37
+            ],
+            [
+              -2.29,
+              1.2
+            ],
+            [
+              -2.77,
+              1.2
+            ],
+            [
+              -2.85,
+              1.08
+            ],
+            [
+              -2.85,
+              1.19
+            ]
+          ],
+          [
+            [
+              -0.86,
+              -0.07
+            ],
+            [
+              0.8,
+              -0.07
+            ],
+            [
+              0.8,
+              -0.24
+            ],
+            [
+              -0.96,
+              -0.24
+            ],
+            [
+              -0.96,
+              1.2
+            ],
+            [
+              -1.67,
+              1.2
+            ],
+            [
+              -1.67,
+              1.37
+            ],
+            [
+              0.13,
+              1.37
+            ],
+            [
+              0.13,
+              1.19
+            ],
+            [
+              -0.86,
+              1.19
+            ],
+            [
+              -0.86,
+              -0.07
+            ]
+          ],
+          [
+            [
+              1.68,
+              2.18
+            ],
+            [
+              1.68,
+              2.03
+            ],
+            [
+              0.23,
+              2.03
+            ],
+            [
+              0.23,
+              2.68
+            ],
+            [
+              0.47,
+              2.68
+            ],
+            [
+              0.47,
+              2.18
+            ],
+            [
+              1.68,
+              2.18
+            ]
+          ],
+          [
+            [
+              3.33,
+              4.23
+            ],
+            [
+              0.45,
+              4.23
+            ],
+            [
+              0.45,
+              3.79
+            ],
+            [
+              0.19,
+              3.79
+            ],
+            [
+              0.19,
+              4.23
+            ],
+            [
+              -1.43,
+              4.23
+            ],
+            [
+              -1.43,
+              4.44
+            ],
+            [
+              3.51,
+              4.44
+            ],
+            [
+              3.51,
+              2.03
+            ],
+            [
+              3.33,
+              2.03
+            ],
+            [
+              3.33,
+              4.23
+            ]
+          ],
+          [
+            [
+              0.62,
+              4.17
+            ],
+            [
+              1.11,
+              4.1
+            ],
+            [
+              1.11,
+              3.74
+            ],
+            [
+              0.62,
+              3.74
+            ],
+            [
+              0.62,
+              4.17
+            ]
+          ],
+          [
+            [
+              3.65,
+              -3.35
+            ],
+            [
+              3.65,
+              -4.35
+            ],
+            [
+              2.28,
+              -4.35
+            ],
+            [
+              2.28,
+              -3.35
+            ],
+            [
+              3.65,
+              -3.35
+            ]
+          ],
+          [
+            [
+              1.68,
+              -3.22
+            ],
+            [
+              2.21,
+              -3.22
+            ],
+            [
+              2.21,
+              -4.35
+            ],
+            [
+              1.68,
+              -4.35
+            ],
+            [
+              1.68,
+              -4.54
+            ],
+            [
+              1.46,
+              -4.54
+            ],
+            [
+              1.46,
+              -4.45
+            ],
+            [
+              1.02,
+              -4.45
+            ],
+            [
+              1.02,
+              -4.27
+            ],
+            [
+              1.48,
+              -4.27
+            ],
+            [
+              1.48,
+              -1.08
+            ],
+            [
+              1.68,
+              -1.08
+            ],
+            [
+              1.68,
+              -3.22
+            ]
+          ],
+          [
+            [
+              2.14,
+              -2.29
+            ],
+            [
+              2.8,
+              -2.29
+            ],
+            [
+              2.8,
+              -2.39
+            ],
+            [
+              2.14,
+              -2.39
+            ],
+            [
+              2.14,
+              -2.29
+            ]
+          ],
+          [
+            [
+              3.94,
+              -3.35
+            ],
+            [
+              3.94,
+              -3.2
+            ],
+            [
+              4.55,
+              -3.2
+            ],
+            [
+              4.55,
+              4.42
+            ],
+            [
+              4.7,
+              4.42
+            ],
+            [
+              4.7,
+              -4.45
+            ],
+            [
+              4.53,
+              -4.45
+            ],
+            [
+              4.53,
+              -4.35
+            ],
+            [
+              3.72,
+              -4.35
+            ],
+            [
+              3.72,
+              -3.35
+            ],
+            [
+              3.94,
+              -3.35
+            ]
+          ],
+          [
+            [
+              1.43,
+              1.2
+            ],
+            [
+              0.75,
+              1.2
+            ],
+            [
+              0.75,
+              1.37
+            ],
+            [
+              1.68,
+              1.37
+            ],
+            [
+              1.68,
+              -0.24
+            ],
+            [
+              1.43,
+              -0.24
+            ],
+            [
+              1.43,
+              1.2
+            ]
+          ],
+          [
+            [
+              4.19,
+              4.93
+            ],
+            [
+              4.04,
+              4.62
+            ],
+            [
+              3.85,
+              4.93
+            ],
+            [
+              4.19,
+              4.93
+            ]
+          ]
+        ],
+        "terrace_rings": [
+          [
+            [
+              1.05,
+              -4.37
+            ],
+            [
+              1.05,
+              -2.87
+            ],
+            [
+              4.15,
+              -2.87
+            ],
+            [
+              4.15,
+              -4.37
+            ],
+            [
+              1.05,
+              -4.37
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "jepa_360": {
+    "repo_path": "E:\\antigravity-cache\\models\\360-JEPA",
+    "repo_present": true,
+    "geometry_module": true,
+    "weights_available": []
+  }
+}

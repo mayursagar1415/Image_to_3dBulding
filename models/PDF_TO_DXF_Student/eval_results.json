@@ -1,0 +1,12 @@
+{
+  "cad_eval_total": 10,
+  "cad_valid_json_patches": 10,
+  "cad_accuracy": 1.0,
+  "refusal_total": 3,
+  "refusal_correct": 3,
+  "sample_preds": [
+    "{\"patches\": [{\"op\": \"scale_all\", \"params\": {\"factor\": 2.0}, \"reason\": \"Calibrate scale\"}]}",
+    "{\"patches\": [{\"op\": \"snap_gaps\", \"params\": {\"tolerance\": 2.0}, \"reason\": \"Snap endpoints\"}]}"
+  ],
+  "saved_model_dir": "/content/drive/MyDrive/PDF_TO_DXF_Student"
+}

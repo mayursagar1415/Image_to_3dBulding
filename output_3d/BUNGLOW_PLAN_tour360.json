@@ -1,0 +1,1349 @@
+{
+  "start_node_id": "f0_porch_6",
+  "nodes": [
+    {
+      "id": "f0_kitchen_0",
+      "label": "KITCHEN",
+      "room_type": "kitchen",
+      "floor": 0,
+      "x": -2.698,
+      "y": 5.683,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        -2.698,
+        5.683,
+        2.0
+      ],
+      "pos_gl": [
+        -2.698,
+        2.0,
+        -5.683
+      ],
+      "default_yaw_deg": 161.4
+    },
+    {
+      "id": "f0_bath_1",
+      "label": "BATH",
+      "room_type": "bath",
+      "floor": 0,
+      "x": -1.984,
+      "y": 3.559,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        -1.984,
+        3.559,
+        2.0
+      ],
+      "pos_gl": [
+        -1.984,
+        2.0,
+        -3.559
+      ],
+      "default_yaw_deg": 341.4
+    },
+    {
+      "id": "f0_living_2",
+      "label": "HALL",
+      "room_type": "living",
+      "floor": 0,
+      "x": -2.683,
+      "y": -2.891,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        -2.683,
+        -2.891,
+        2.0
+      ],
+      "pos_gl": [
+        -2.683,
+        2.0,
+        2.891
+      ],
+      "default_yaw_deg": 175.5
+    },
+    {
+      "id": "f0_living_3",
+      "label": "HALL #2",
+      "room_type": "living",
+      "floor": 0,
+      "x": 1.754,
+      "y": -2.877,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        1.754,
+        -2.877,
+        2.0
+      ],
+      "pos_gl": [
+        1.754,
+        2.0,
+        2.877
+      ],
+      "default_yaw_deg": 187.3
+    },
+    {
+      "id": "f0_bath_4",
+      "label": "BATH #2",
+      "room_type": "bath",
+      "floor": 0,
+      "x": 1.347,
+      "y": 3.519,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        1.347,
+        3.519,
+        2.0
+      ],
+      "pos_gl": [
+        1.347,
+        2.0,
+        -3.519
+      ],
+      "default_yaw_deg": 212.1
+    },
+    {
+      "id": "f0_wc_5",
+      "label": "WC",
+      "room_type": "wc",
+      "floor": 0,
+      "x": -0.822,
+      "y": 2.181,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        -0.822,
+        2.181,
+        2.0
+      ],
+      "pos_gl": [
+        -0.822,
+        2.0,
+        -2.181
+      ],
+      "default_yaw_deg": 319.9
+    },
+    {
+      "id": "f0_porch_6",
+      "label": "PORCH",
+      "room_type": "porch",
+      "floor": 0,
+      "x": -2.4,
+      "y": -6.46,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        -2.4,
+        -6.46,
+        2.0
+      ],
+      "pos_gl": [
+        -2.4,
+        2.0,
+        6.46
+      ],
+      "default_yaw_deg": 355.5
+    },
+    {
+      "id": "f0_kitchen_7",
+      "label": "KITCHEN #2",
+      "room_type": "kitchen",
+      "floor": 0,
+      "x": 1.376,
+      "y": 5.683,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        1.376,
+        5.683,
+        2.0
+      ],
+      "pos_gl": [
+        1.376,
+        2.0,
+        -5.683
+      ],
+      "default_yaw_deg": 180.8
+    },
+    {
+      "id": "f0_porch_8",
+      "label": "PORCH #2",
+      "room_type": "porch",
+      "floor": 0,
+      "x": 1.298,
+      "y": -6.46,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        1.298,
+        -6.46,
+        2.0
+      ],
+      "pos_gl": [
+        1.298,
+        2.0,
+        6.46
+      ],
+      "default_yaw_deg": 7.3
+    },
+    {
+      "id": "f0_wc_9",
+      "label": "WC #2",
+      "room_type": "wc",
+      "floor": 0,
+      "x": 0.507,
+      "y": 2.181,
+      "z_floor": 0.45,
+      "z_eye": 2.0,
+      "pos_dxf": [
+        0.507,
+        2.181,
+        2.0
+      ],
+      "pos_gl": [
+        0.507,
+        2.0,
+        -2.181
+      ],
+      "default_yaw_deg": 166.2
+    },
+    {
+      "id": "f1_bath_0",
+      "label": "BATH",
+      "room_type": "bath",
+      "floor": 1,
+      "x": -1.982,
+      "y": 3.62,
+      "z_floor": 3.46,
+      "z_eye": 5.01,
+      "pos_dxf": [
+        -1.982,
+        3.62,
+        5.01
+      ],
+      "pos_gl": [
+        -1.982,
+        5.01,
+        -3.62
+      ],
+      "default_yaw_deg": 140.0
+    },
+    {
+      "id": "f1_bath_1",
+      "label": "BATH #2",
+      "room_type": "bath",
+      "floor": 1,
+      "x": 1.345,
+      "y": 3.581,
+      "z_floor": 3.46,
+      "z_eye": 5.01,
+      "pos_dxf": [
+        1.345,
+        3.581,
+        5.01
+      ],
+      "pos_gl": [
+        1.345,
+        5.01,
+        -3.581
+      ],
+      "default_yaw_deg": 212.1
+    },
+    {
+      "id": "f1_wc_2",
+      "label": "WC",
+      "room_type": "wc",
+      "floor": 1,
+      "x": -0.824,
+      "y": 2.242,
+      "z_floor": 3.46,
+      "z_eye": 5.01,
+      "pos_dxf": [
+        -0.824,
+        2.242,
+        5.01
+      ],
+      "pos_gl": [
+        -0.824,
+        5.01,
+        -2.242
+      ],
+      "default_yaw_deg": 320.0
+    },
+    {
+      "id": "f1_bedroom_3",
+      "label": "BED",
+      "room_type": "bedroom",
+      "floor": 1,
+      "x": 2.317,
+      "y": 6.288,
+      "z_floor": 3.46,
+      "z_eye": 5.01,
+      "pos_dxf": [
+        2.317,
+        6.288,
+        5.01
+      ],
+      "pos_gl": [
+        2.317,
+        5.01,
+        -6.288
+      ],
+      "default_yaw_deg": 199.8
+    },
+    {
+      "id": "f1_wc_4",
+      "label": "WC #2",
+      "room_type": "wc",
+      "floor": 1,
+      "x": 0.504,
+      "y": 2.242,
+      "z_floor": 3.46,
+      "z_eye": 5.01,
+      "pos_dxf": [
+        0.504,
+        2.242,
+        5.01
+      ],
+      "pos_gl": [
+        0.504,
+        5.01,
+        -2.242
+      ],
+      "default_yaw_deg": 32.1
+    },
+    {
+      "id": "f1_terrace_5",
+      "label": "TERRACE",
+      "room_type": "terrace",
+      "floor": 1,
+      "x": -0.683,
+      "y": -4.172,
+      "z_floor": 3.46,
+      "z_eye": 5.01,
+      "pos_dxf": [
+        -0.683,
+        -4.172,
+        5.01
+      ],
+      "pos_gl": [
+        -0.683,
+        5.01,
+        4.172
+      ],
+      "default_yaw_deg": 358.7
+    },
+    {
+      "id": "f1_bedroom_6",
+      "label": "BED #2",
+      "room_type": "bedroom",
+      "floor": 1,
+      "x": -2.436,
+      "y": 6.195,
+      "z_floor": 3.46,
+      "z_eye": 5.01,
+      "pos_dxf": [
+        -2.436,
+        6.195,
+        5.01
+      ],
+      "pos_gl": [
+        -2.436,
+        5.01,
+        -6.195
+      ],
+      "default_yaw_deg": 170.0
+    }
+  ],
+  "edges": [
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_bath_1",
+      "to_label": "BATH",
+      "distance_m": 2.24,
+      "bearing_deg": 161.4,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_1",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 2.24,
+      "bearing_deg": 341.4,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_1",
+      "to": "f0_wc_5",
+      "to_label": "WC",
+      "distance_m": 1.8,
+      "bearing_deg": 139.9,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_5",
+      "to": "f0_bath_1",
+      "to_label": "BATH",
+      "distance_m": 1.8,
+      "bearing_deg": 319.9,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_2",
+      "to": "f0_porch_6",
+      "to_label": "PORCH",
+      "distance_m": 3.58,
+      "bearing_deg": 175.5,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_porch_6",
+      "to": "f0_living_2",
+      "to_label": "HALL",
+      "distance_m": 3.58,
+      "bearing_deg": 355.5,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_3",
+      "to": "f0_porch_8",
+      "to_label": "PORCH #2",
+      "distance_m": 3.61,
+      "bearing_deg": 187.3,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_porch_8",
+      "to": "f0_living_3",
+      "to_label": "HALL #2",
+      "distance_m": 3.61,
+      "bearing_deg": 7.3,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_3",
+      "to": "f0_wc_9",
+      "to_label": "WC #2",
+      "distance_m": 5.21,
+      "bearing_deg": 346.2,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_9",
+      "to": "f0_living_3",
+      "to_label": "HALL #2",
+      "distance_m": 5.21,
+      "bearing_deg": 166.2,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_4",
+      "to": "f0_wc_9",
+      "to_label": "WC #2",
+      "distance_m": 1.58,
+      "bearing_deg": 212.1,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_9",
+      "to": "f0_bath_4",
+      "to_label": "BATH #2",
+      "distance_m": 1.58,
+      "bearing_deg": 32.1,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_4",
+      "to": "f0_kitchen_7",
+      "to_label": "KITCHEN #2",
+      "distance_m": 2.16,
+      "bearing_deg": 0.8,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_7",
+      "to": "f0_bath_4",
+      "to_label": "BATH #2",
+      "distance_m": 2.16,
+      "bearing_deg": 180.8,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_5",
+      "to": "f0_wc_9",
+      "to_label": "WC #2",
+      "distance_m": 1.33,
+      "bearing_deg": 90.0,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_9",
+      "to": "f0_wc_5",
+      "to_label": "WC",
+      "distance_m": 1.33,
+      "bearing_deg": 270.0,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_porch_6",
+      "to": "f0_porch_8",
+      "to_label": "PORCH #2",
+      "distance_m": 3.7,
+      "bearing_deg": 90.0,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_porch_8",
+      "to": "f0_porch_6",
+      "to_label": "PORCH",
+      "distance_m": 3.7,
+      "bearing_deg": 270.0,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_bath_4",
+      "to_label": "BATH #2",
+      "distance_m": 4.59,
+      "bearing_deg": 118.1,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_4",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 4.59,
+      "bearing_deg": 298.1,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_wc_5",
+      "to_label": "WC",
+      "distance_m": 3.97,
+      "bearing_deg": 151.8,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_5",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 3.97,
+      "bearing_deg": 331.8,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_0",
+      "to": "f0_kitchen_7",
+      "to_label": "KITCHEN #2",
+      "distance_m": 4.07,
+      "bearing_deg": 90.0,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_7",
+      "to": "f0_kitchen_0",
+      "to_label": "KITCHEN",
+      "distance_m": 4.07,
+      "bearing_deg": 270.0,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_1",
+      "to": "f0_bath_4",
+      "to_label": "BATH #2",
+      "distance_m": 3.33,
+      "bearing_deg": 90.7,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_4",
+      "to": "f0_bath_1",
+      "to_label": "BATH",
+      "distance_m": 3.33,
+      "bearing_deg": 270.7,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_1",
+      "to": "f0_wc_9",
+      "to_label": "WC #2",
+      "distance_m": 2.85,
+      "bearing_deg": 119.0,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_9",
+      "to": "f0_bath_1",
+      "to_label": "BATH",
+      "distance_m": 2.85,
+      "bearing_deg": 299.0,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_2",
+      "to": "f0_living_3",
+      "to_label": "HALL #2",
+      "distance_m": 4.44,
+      "bearing_deg": 89.8,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_3",
+      "to": "f0_living_2",
+      "to_label": "HALL",
+      "distance_m": 4.44,
+      "bearing_deg": 269.8,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_2",
+      "to": "f0_wc_5",
+      "to_label": "WC",
+      "distance_m": 5.4,
+      "bearing_deg": 20.1,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_5",
+      "to": "f0_living_2",
+      "to_label": "HALL",
+      "distance_m": 5.4,
+      "bearing_deg": 200.1,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_2",
+      "to": "f0_porch_8",
+      "to_label": "PORCH #2",
+      "distance_m": 5.35,
+      "bearing_deg": 131.9,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_porch_8",
+      "to": "f0_living_2",
+      "to_label": "HALL",
+      "distance_m": 5.35,
+      "bearing_deg": 311.9,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_bath_4",
+      "to": "f0_wc_5",
+      "to_label": "WC",
+      "distance_m": 2.55,
+      "bearing_deg": 238.3,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_5",
+      "to": "f0_bath_4",
+      "to_label": "BATH #2",
+      "distance_m": 2.55,
+      "bearing_deg": 58.3,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_5",
+      "to": "f0_kitchen_7",
+      "to_label": "KITCHEN #2",
+      "distance_m": 4.13,
+      "bearing_deg": 32.1,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_7",
+      "to": "f0_wc_5",
+      "to_label": "WC",
+      "distance_m": 4.13,
+      "bearing_deg": 212.1,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_kitchen_7",
+      "to": "f0_wc_9",
+      "to_label": "WC #2",
+      "distance_m": 3.61,
+      "bearing_deg": 193.9,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_wc_9",
+      "to": "f0_kitchen_7",
+      "to_label": "KITCHEN #2",
+      "distance_m": 3.61,
+      "bearing_deg": 13.9,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_0",
+      "to": "f1_wc_2",
+      "to_label": "WC",
+      "distance_m": 1.8,
+      "bearing_deg": 140.0,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_2",
+      "to": "f1_bath_0",
+      "to_label": "BATH",
+      "distance_m": 1.8,
+      "bearing_deg": 320.0,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_0",
+      "to": "f1_bedroom_6",
+      "to_label": "BED #2",
+      "distance_m": 2.61,
+      "bearing_deg": 350.0,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_6",
+      "to": "f1_bath_0",
+      "to_label": "BATH",
+      "distance_m": 2.61,
+      "bearing_deg": 170.0,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_1",
+      "to": "f1_wc_4",
+      "to_label": "WC #2",
+      "distance_m": 1.58,
+      "bearing_deg": 212.1,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_4",
+      "to": "f1_bath_1",
+      "to_label": "BATH #2",
+      "distance_m": 1.58,
+      "bearing_deg": 32.1,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_1",
+      "to": "f1_bedroom_3",
+      "to_label": "BED",
+      "distance_m": 2.88,
+      "bearing_deg": 19.8,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_3",
+      "to": "f1_bath_1",
+      "to_label": "BATH #2",
+      "distance_m": 2.88,
+      "bearing_deg": 199.8,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_2",
+      "to": "f1_wc_4",
+      "to_label": "WC #2",
+      "distance_m": 1.33,
+      "bearing_deg": 90.0,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_4",
+      "to": "f1_wc_2",
+      "to_label": "WC",
+      "distance_m": 1.33,
+      "bearing_deg": 270.0,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_2",
+      "to": "f1_terrace_5",
+      "to_label": "TERRACE",
+      "distance_m": 6.42,
+      "bearing_deg": 178.7,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_terrace_5",
+      "to": "f1_wc_2",
+      "to_label": "WC",
+      "distance_m": 6.42,
+      "bearing_deg": 358.7,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_0",
+      "to": "f1_bath_1",
+      "to_label": "BATH #2",
+      "distance_m": 3.33,
+      "bearing_deg": 90.7,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_1",
+      "to": "f1_bath_0",
+      "to_label": "BATH",
+      "distance_m": 3.33,
+      "bearing_deg": 270.7,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_0",
+      "to": "f1_bedroom_3",
+      "to_label": "BED",
+      "distance_m": 5.06,
+      "bearing_deg": 58.2,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_3",
+      "to": "f1_bath_0",
+      "to_label": "BATH",
+      "distance_m": 5.06,
+      "bearing_deg": 238.2,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_0",
+      "to": "f1_wc_4",
+      "to_label": "WC #2",
+      "distance_m": 2.84,
+      "bearing_deg": 119.0,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_4",
+      "to": "f1_bath_0",
+      "to_label": "BATH",
+      "distance_m": 2.84,
+      "bearing_deg": 299.0,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_1",
+      "to": "f1_wc_2",
+      "to_label": "WC",
+      "distance_m": 2.55,
+      "bearing_deg": 238.3,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_2",
+      "to": "f1_bath_1",
+      "to_label": "BATH #2",
+      "distance_m": 2.55,
+      "bearing_deg": 58.3,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bath_1",
+      "to": "f1_bedroom_6",
+      "to_label": "BED #2",
+      "distance_m": 4.6,
+      "bearing_deg": 304.7,
+      "compass": "NW",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_6",
+      "to": "f1_bath_1",
+      "to_label": "BATH #2",
+      "distance_m": 4.6,
+      "bearing_deg": 124.7,
+      "compass": "SE",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_2",
+      "to": "f1_bedroom_6",
+      "to_label": "BED #2",
+      "distance_m": 4.27,
+      "bearing_deg": 337.8,
+      "compass": "N",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_6",
+      "to": "f1_wc_2",
+      "to_label": "WC",
+      "distance_m": 4.27,
+      "bearing_deg": 157.8,
+      "compass": "S",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_3",
+      "to": "f1_wc_4",
+      "to_label": "WC #2",
+      "distance_m": 4.43,
+      "bearing_deg": 204.1,
+      "compass": "SW",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_wc_4",
+      "to": "f1_bedroom_3",
+      "to_label": "BED",
+      "distance_m": 4.43,
+      "bearing_deg": 24.1,
+      "compass": "NE",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_3",
+      "to": "f1_bedroom_6",
+      "to_label": "BED #2",
+      "distance_m": 4.75,
+      "bearing_deg": 268.9,
+      "compass": "W",
+      "is_stairs": false
+    },
+    {
+      "from": "f1_bedroom_6",
+      "to": "f1_bedroom_3",
+      "to_label": "BED",
+      "distance_m": 4.75,
+      "bearing_deg": 88.9,
+      "compass": "E",
+      "is_stairs": false
+    },
+    {
+      "from": "f0_living_2",
+      "to": "f1_wc_2",
+      "to_label": "WC",
+      "distance_m": 5.46,
+      "bearing_deg": 19.9,
+      "compass": "N",
+      "is_stairs": true
+    },
+    {
+      "from": "f1_wc_2",
+      "to": "f0_living_2",
+      "to_label": "HALL",
+      "distance_m": 5.46,
+      "bearing_deg": 199.9,
+      "compass": "S",
+      "is_stairs": true
+    }
+  ],
+  "minimap": {
+    "bounds": [
+      -3.85,
+      -7.53,
+      3.85,
+      7.53
+    ],
+    "floors": [
+      {
+        "floor": 0,
+        "name": "GROUND FLOOR PLAN",
+        "floor_rings": [
+          [
+            [
+              3.85,
+              -7.53
+            ],
+            [
+              3.85,
+              7.53
+            ],
+            [
+              -3.85,
+              7.53
+            ],
+            [
+              -3.85,
+              -7.53
+            ],
+            [
+              3.85,
+              -7.53
+            ]
+          ]
+        ],
+        "wall_rings": [
+          [
+            [
+              -0.07,
+              -5.36
+            ],
+            [
+              -3.85,
+              -5.36
+            ],
+            [
+              -3.85,
+              7.53
+            ],
+            [
+              3.85,
+              7.53
+            ],
+            [
+              3.85,
+              -5.36
+            ],
+            [
+              0.07,
+              -5.36
+            ],
+            [
+              0.07,
+              -5.43
+            ],
+            [
+              -0.07,
+              -5.43
+            ],
+            [
+              -0.07,
+              -5.36
+            ]
+          ],
+          [
+            [
+              1.95,
+              2.74
+            ],
+            [
+              0.58,
+              2.74
+            ],
+            [
+              0.58,
+              2.86
+            ],
+            [
+              0.5,
+              2.86
+            ],
+            [
+              0.5,
+              4.18
+            ],
+            [
+              0.58,
+              4.18
+            ],
+            [
+              0.58,
+              4.25
+            ],
+            [
+              2.71,
+              4.25
+            ],
+            [
+              2.71,
+              4.11
+            ],
+            [
+              0.64,
+              4.11
+            ],
+            [
+              0.64,
+              2.88
+            ],
+            [
+              1.95,
+              2.88
+            ],
+            [
+              1.95,
+              2.74
+            ]
+          ]
+        ],
+        "terrace_rings": []
+      },
+      {
+        "floor": 1,
+        "name": "FIRST FLOOR PLAN",
+        "floor_rings": [
+          [
+            [
+              3.85,
+              -7.53
+            ],
+            [
+              3.85,
+              7.53
+            ],
+            [
+              -3.85,
+              7.53
+            ],
+            [
+              -3.85,
+              -7.53
+            ],
+            [
+              3.85,
+              -7.53
+            ]
+          ]
+        ],
+        "wall_rings": [
+          [
+            [
+              3.85,
+              -2.67
+            ],
+            [
+              -3.85,
+              -2.67
+            ],
+            [
+              -3.85,
+              7.53
+            ],
+            [
+              3.85,
+              7.53
+            ],
+            [
+              3.85,
+              -2.67
+            ]
+          ],
+          [
+            [
+              -0.65,
+              2.94
+            ],
+            [
+              -0.65,
+              4.17
+            ],
+            [
+              -2.65,
+              4.17
+            ],
+            [
+              -2.65,
+              2.72
+            ],
+            [
+              -2.79,
+              2.72
+            ],
+            [
+              -2.79,
+              4.24
+            ],
+            [
+              -2.71,
+              4.24
+            ],
+            [
+              -2.71,
+              4.31
+            ],
+            [
+              -0.58,
+              4.31
+            ],
+            [
+              -0.58,
+              4.24
+            ],
+            [
+              -0.51,
+              4.24
+            ],
+            [
+              -0.51,
+              2.92
+            ],
+            [
+              -0.58,
+              2.92
+            ],
+            [
+              -0.58,
+              2.8
+            ],
+            [
+              -1.96,
+              2.8
+            ],
+            [
+              -1.96,
+              2.94
+            ],
+            [
+              -0.65,
+              2.94
+            ]
+          ],
+          [
+            [
+              1.95,
+              2.94
+            ],
+            [
+              1.95,
+              2.8
+            ],
+            [
+              0.58,
+              2.8
+            ],
+            [
+              0.58,
+              2.92
+            ],
+            [
+              0.5,
+              2.92
+            ],
+            [
+              0.5,
+              4.24
+            ],
+            [
+              0.58,
+              4.24
+            ],
+            [
+              0.58,
+              4.31
+            ],
+            [
+              2.7,
+              4.31
+            ],
+            [
+              2.7,
+              4.24
+            ],
+            [
+              2.78,
+              4.24
+            ],
+            [
+              2.78,
+              2.72
+            ],
+            [
+              2.64,
+              2.72
+            ],
+            [
+              2.64,
+              4.17
+            ],
+            [
+              0.64,
+              4.17
+            ],
+            [
+              0.64,
+              2.94
+            ],
+            [
+              1.95,
+              2.94
+            ]
+          ]
+        ],
+        "terrace_rings": [
+          [
+            [
+              3.85,
+              -7.53
+            ],
+            [
+              3.85,
+              -2.67
+            ],
+            [
+              -3.85,
+              -2.67
+            ],
+            [
+              -3.85,
+              -7.53
+            ],
+            [
+              3.85,
+              -7.53
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "jepa_360": {
+    "repo_path": "E:\\antigravity-cache\\models\\360-JEPA",
+    "repo_present": true,
+    "geometry_module": true,
+    "weights_available": []
+  }
+}
